@@ -7,6 +7,8 @@
 [![pnpm](https://img.shields.io/badge/pnpm-9-orange.svg)](https://pnpm.io)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black.svg)](https://nextjs.org)
 
+[![Buy me a coffee](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/ialias)
+
 🇮🇹 [Leggi in italiano](README.it.md)
 
 > **Part of a small web-compliance toolkit.** AccessiScan tells you *what* is wrong with a
